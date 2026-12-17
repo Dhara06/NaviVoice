@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+:root { color-scheme: dark; font-family: system-ui, sans-serif; }
+body { margin: 0; background: #000; color: #fff; }
+
+.nv {
+  display: flex; flex-direction: column; gap: 12px;
+  height: 100dvh; max-width: 600px; margin: 0 auto; padding: 12px;
+  box-sizing: border-box;
+}
+.nv header { display: flex; justify-content: space-between; align-items: center; }
+.nv h1 { margin: 0; font-size: 1.4rem; font-weight: 700; }
+.nv select { background: #000; border: 2px solid #fff; border-radius: 10px; padding: 10px; }
+.nv video { height: 18dvh; width: 100%; object-fit: contain; }
+.nv-status { margin: 0; max-height: 18dvh; overflow-y: auto; font-size: 1.1rem; }
+
+.nv button {
+  min-height: 72px; border: 3px solid #fff; border-radius: 18px;
+  background: #000; font-size: 1.25rem; font-weight: 700; cursor: pointer;
+}
+.nv button:focus-visible { outline: 5px solid #6cf; outline-offset: 2px; }
+.nv button:disabled { opacity: 0.4; }
+
+.nv .nv-main { flex: 1; font-size: 2.2rem; background: #ffd400; color: #000; border-color: #ffd400; }
+.nv .nv-main.listening { background: #00e08a; border-color: #00e08a; }
+.nv .nv-main.busy { background: #9ecbff; border-color: #9ecbff; }
+
+.nv nav { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.nv .nv-stop { background: #b00020; }
