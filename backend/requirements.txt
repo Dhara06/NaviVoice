@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+python-multipart==0.0.34
+python-dotenv==1.2.4
+google-genai

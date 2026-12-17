@@ -1,7 +1,5 @@
+backend/.env
+backend/.venv/
 node_modules/
 dist/
-.env
-.env.*
-venv/
-.venv/
 __pycache__/
